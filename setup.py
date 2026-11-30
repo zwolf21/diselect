@@ -12,7 +12,6 @@ setup(
 	long_description=long_description,
 	long_description_content_type="text/markdown",
 	author = 'HS Moon',
-	author_email = 'pbr112@naver.com',
 	py_modules = ['diselect'],
 	install_requires=[],
 	keywords=['diselect', 'dict select', 'flatten', 'dict flatten', 'dict in list', 'list of dict'],

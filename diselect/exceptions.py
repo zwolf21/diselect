@@ -5,7 +5,7 @@ class QueryBase(Exception):
 class InvalidQueryKey(QueryBase):
 
     def __str__(self):
-        return 'Invalid Query Keys {}'.fomrat(self.args)
+        return 'Invalid Query Keys {}'.format(self.args)
 
 
 class InvalidQueryValues(QueryBase):
